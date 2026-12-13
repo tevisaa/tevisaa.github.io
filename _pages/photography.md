@@ -24,13 +24,13 @@ author_profile: true
     <a href="{{ site.baseurl }}/images/000008730021.png" data-lightbox="art-gallery" data-title="Art 1">
       <img src="{{ site.baseurl }}/images/000008730021.png" alt="Art 1">
     </a>
-    <p>Meghan King and Akshay Mehra processing a 3D reconstruction of a spur and groove structure using structure from motion (SfM).</p>
+    <p>Meghan King and Akshay Mehra processing a 3D reconstruction of a spur and groove structure using structure from motion.</p>
   </div>
   <div class="art-item">
     <a href="{{ site.baseurl }}/images/000008730023.png" data-lightbox="art-gallery" data-title="Art 1">
       <img src="{{ site.baseurl }}/images/000008730023.png" alt="Art 1">
     </a>
-    <p>Sunset on Tu Nedhé (modern Great Slave Lake) in Nipin Bay, N.W.T., Canada.</p>
+    <p>Sunset on Tu Nedhé in Nipin Bay, N.W.T., Canada.</p>
   </div>
   <div class="art-item">
     <a href="{{ site.baseurl }}/images/000008730020.png" data-lightbox="art-gallery" data-title="Art 1">
@@ -48,13 +48,13 @@ author_profile: true
     <a href="{{ site.baseurl }}/images/000008730032.png" data-lightbox="art-gallery" data-title="Art 1">
       <img src="{{ site.baseurl }}/images/000008730032.png" alt="Art 1">
     </a>
-    <p>Traveling to the South Pethei Peninsula in the East Arm of Tu Nedhé (modern Great Slave Lake) by boat.</p>
+    <p>Traveling to the South Pethei Peninsula in the East Arm of Tu Nedhé by boat.</p>
   </div>
   <div class="art-item">
     <a href="{{ site.baseurl }}/images/000008730030.png" data-lightbox="art-gallery" data-title="Art 1">
       <img src="{{ site.baseurl }}/images/000008730030.png" alt="Art 1">
     </a>
-    <p>Exposure of an unconformity in the East Arm of Tu Nedhé (modern Great Slave Lake).</p>
+    <p>Exposure of an unconformity in the East Arm of Tu Nedhé.</p>
   </div>
   <div class="art-item">
     <a href="{{ site.baseurl }}/images/000008710022.png" data-lightbox="art-gallery" data-title="Art 1">
@@ -78,7 +78,7 @@ author_profile: true
     <a href="{{ site.baseurl }}/images/000008710016.png" data-lightbox="art-gallery" data-title="Art 1">
       <img src="{{ site.baseurl }}/images/000008710016.png" alt="Art 1">
     </a>
-    <p>Image taken by Akshay Mehra of myself with our differential global positioning system (DGPS) on the South Pethei Peninsula.</p>
+    <p>Image taken by Akshay Mehra of myself with our differential global positioning system on the South Pethei Peninsula.</p>
   </div>
   <div class="art-item">
     <a href="{{ site.baseurl }}/images/000008710005.png" data-lightbox="art-gallery" data-title="Art 1">
@@ -126,13 +126,13 @@ author_profile: true
     <a href="{{ site.baseurl }}/images/000008740035.jpg" data-lightbox="art-gallery" data-title="Art 1">
       <img src="{{ site.baseurl }}/images/000008740035.jpg" alt="Art 1">
     </a>
-    <p>Morning fog on Tu Nedhé (modern Great Slave Lake).</p>
+    <p>Morning fog on Tu Nedhé.</p>
   </div>
   <div class="art-item">
     <a href="{{ site.baseurl }}/images/000008740037.png" data-lightbox="art-gallery" data-title="Art 1">
       <img src="{{ site.baseurl }}/images/000008740037.png" alt="Art 1">
     </a>
-    <p>Sunrise on our last day on Tu Nedhé (modern Great Slave Lake).</p>
+    <p>Sunrise on our last day on Tu Nedhé.</p>
   </div>
   <div class="art-item">
     <a href="{{ site.baseurl }}/images/000666320013.jpg" data-lightbox="art-gallery" data-title="Art 2">
