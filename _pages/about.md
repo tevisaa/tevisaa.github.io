@@ -9,7 +9,95 @@ redirect_from:
 
 *I am a prospective graduate student who is eager to work on problems related to complex diseases and their comorbidities.*
 
-My long-term objective is to identify and validate the drivers of complex diseases, whether connective tissue disorders or autoimmune diseases. I am particularly interested in how crosstalk among different tissue types and signaling pathways contribute to symptoms that remain poorly understood and challenging to treat, such as chronic pain and fatigue. I also aim to improve outcomes and expand resources for patients using patient- and community-informed perspectives.
+As inspired by my experiences as a patient, I am eager to transition back into biomedicine from a path in geoscience. My long-term objective is to identify and validate the drivers of complex diseases and translate basic research into better management strategies for patients. I also aim to improve outcomes and expand resources for patients using patient- and community-informed perspectives.
+
+<!-- I am particularly interested in how crosstalk among different tissue types and signaling pathways contribute to symptoms that remain poorly understood and challenging to treat, such as chronic pain and fatigue. 
+
+I am particularly interested in crosstalk between the immune system and tissue microenvironments and 
+
+
+
+how disruption of communication 
+normal activity
+interactions
+can result in
+
+
+
+ how breakdowns between these systems 
+
+ in interactions between these systems 
+
+
+can be repaired
+reworked
+targeted
+
+
+ these interactions 
+
+
+
+
+contributes to disease features that 
+
+
+
+to eventually become
+
+potential 
+
+therapeutic intervention
+
+can be sites 
+hold information for 
+can be 
+
+work to create 
+
+disease features
+
+sites for therapeutic intervention
+
+a site for therapeutic intervention
+
+acts as sites
+
+can potential be 
+
+therapeutic involvement
+
+signaling, tissue microenvironment
+
+
+
+investigating
+
+studying how
+
+the crosstalk between
+
+I am particularly interested in studying the crosstalk between the immune system and tissue microenvironments
+
+I am particularly interested in 
+
+excited about
+
+transition from geoscience back into medical research
+
+patient experience
+
+pathogenesis
+
+ to features of diseases that 
+
+contributes 
+
+microenvironment
+
+contribute to disease features that are poorly understood and difficult to treat 
+
+, whether for connective tissue disorders or autoimmune diseases -->
 
 <!-- My long-term objective is to identify and validate the drivers of gastrointestinal diseases. I am particularly interested in how crosstalk among gastrointestinal tissues, inflammatory pathways, and neuroimmune signaling produces conditions that remain poorly understood and challenging to treat, such as inflammatory bowel syndrome. As a prospective graduate student, I aim to improve outcomes and expand resources for patients using patient- and community-informed perspectives. -->
 
